@@ -1,10 +1,10 @@
 {
-  "version": "0.4.84",
-  "notes": "- feat: split 26.3 to client-263 and auto-purge mismatched jars (v0.4.84)\n",
-  "pub_date": "2026-11-06T16:21:10Z",
+  "version": "0.4.85",
+  "notes": "- feat(servers,settings): add local server hosting, custom JAR/backup import, file manager, Aikar flags, and cleaned-up Network settings (v0.4.85)\n- fix(updater): route 26.2 to client-262, skip legacy 26.2 bytecode patch\n- fix(updater): unify 26.x versions under client-26x family\n",
+  "pub_date": "2026-12-06T04:12:16Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTL04rRWZ4UmN0UFJSNUFHWkhvbU9LOGxkdEFNTllaOE5rc2dzckp5L1RJR2w5L1cwYUNjN2FacE55Sm51NWZUNDZzRDNZVXNzcmlKaytTelliVUM0dVo4MCtMQ3BybFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzOTgyMDcwCWZpbGU6TXl0aG9meUNsaWVudC1zZXR1cC5leGUKMzJGNVFvMXV5Nk90aHViOXR5dWloMUpMNnVPTjFXcHJiUGlOdEJMU0d3WkpWV1FEU0tSM0NUV3NYL1pWSTdhdmNzYll6UmJsaDJhRW1XOC95SWNmQ1E9PQo=",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTL04rRWZ4UmN0UFVmWUN2c3hFRHlaY2plOFRvQUR0cElWTjZDR1hQTWdUdkFidjd1QXFhZVd4WHdna3VoNW55RDRBbWVnNlZuT2xsUVRmNkpwRUp6TFQxcVFxZExpbndzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTMwMzM2CWZpbGU6TXl0aG9meUNsaWVudC1zZXR1cC5leGUKdGR4WDlBMCt6c0NtY3Q1eEt6eVZDeW1LVjEyazBkbzJqWVVUejlZeWhvK1ZIeVBNTFhhaXh0aFZYSW9DRTlwdVlWem1ORzhrYmNtSWZ3WXlpcUJ5Q0E9PQo=",
       "url": "https://github.com/Mythofy-development/Manifests/releases/download/launcher-stable/MythofyClient-setup.exe"
     }
   }

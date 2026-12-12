@@ -1,10 +1,10 @@
 {
-  "version": "0.4.85",
-  "notes": "- feat(servers,settings): add local server hosting, custom JAR/backup import, file manager, Aikar flags, and cleaned-up Network settings (v0.4.85)\n- fix(updater): route 26.2 to client-262, skip legacy 26.2 bytecode patch\n- fix(updater): unify 26.x versions under client-26x family\n",
-  "pub_date": "2026-12-06T04:12:16Z",
+  "version": "0.4.86",
+  "notes": "- Merge pull request #15 from Mythofy-development/feat/local-server-hosting\n- feat(servers,privacy): add remote access relay (*.client.mythofy.net), streamer IP privacy mode, and launcher perf fixes (v0.4.86)\n- feat(servers,settings): add local server hosting, custom JAR/backup import, file manager, Aikar flags, and cleaned-up Network settings (v0.4.85)\n- fix(updater): route 26.2 to client-262, skip legacy 26.2 bytecode patch\n- fix(updater): unify 26.x versions under client-26x family\n",
+  "pub_date": "2026-12-12T00:44:27Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTL04rRWZ4UmN0UFVmWUN2c3hFRHlaY2plOFRvQUR0cElWTjZDR1hQTWdUdkFidjd1QXFhZVd4WHdna3VoNW55RDRBbWVnNlZuT2xsUVRmNkpwRUp6TFQxcVFxZExpbndzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTMwMzM2CWZpbGU6TXl0aG9meUNsaWVudC1zZXR1cC5leGUKdGR4WDlBMCt6c0NtY3Q1eEt6eVZDeW1LVjEyazBkbzJqWVVUejlZeWhvK1ZIeVBNTFhhaXh0aFZYSW9DRTlwdVlWem1ORzhrYmNtSWZ3WXlpcUJ5Q0E9PQo=",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTL04rRWZ4UmN0UFhYblY2Q3Y0M1VGc3dmVkFGVEJ6cy9DVDFub1k5bG1tUU51aitLb1lCQjUvM3NNVTV3cW53aktKMDhabllrYitJdDlKZkRWVjEvYllQTllFNzNUSHdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDM2MjY3CWZpbGU6TXl0aG9meUNsaWVudC1zZXR1cC5leGUKZnhVZngrVkVNTUs0VFhiTEVIcXBRalIxSlpYWUxyeklHZUVSdWtQNGN0amRjVWFmdERhdjBxTkIvOTl1NDJ2d1ROYlUwSVJ6SldPSmk5L2R6MGl3Q2c9PQo=",
       "url": "https://github.com/Mythofy-development/Manifests/releases/download/launcher-stable/MythofyClient-setup.exe"
     }
   }

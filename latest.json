@@ -1,11 +1,12 @@
 {
   "version": "0.4.87",
-  "notes": "- Merge pull request #15 from Mythofy-development/feat/local-server-hosting\n- feat(servers,privacy): add remote access relay (*.client.mythofy.net), streamer IP privacy mode, and launcher perf fixes (v0.4.86)\n- feat(servers,settings): add local server hosting, custom JAR/backup import, file manager, Aikar flags, and cleaned-up Network settings (v0.4.85)\n- fix(updater): route 26.2 to client-262, skip legacy 26.2 bytecode patch\n- fix(updater): unify 26.x versions under client-26x family\n",
-  "pub_date": "2026-12-14T04:13:59Z",
+  "notes": "- chore(release): bump launcher to v0.4.87\n- fix(auth): use incognito login popup with unique labels so closed MS sign-in never stays white\n- feat(macos): add Codemagic universal macOS build and fix macOS launch/updater support\n",
+  "pub_date": "2026-12-14T04:15:23Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTL04rRWZ4UmN0UFhYblY2Q3Y0M1VGc3dmVkFGVEJ6cy9DVDFub1k5bG1tUU51aitLb1lCQjUvM3NNVTV3cW53aktKMDhabllrYitJdDlKZkRWVjEvYllQTllFNzNUSHdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDM2MjY3CWZpbGU6TXl0aG9meUNsaWVudC1zZXR1cC5leGUKZnhVZngrVkVNTUs0VFhiTEVIcXBRalIxSlpYWUxyeklHZUVSdWtQNGN0amRjVWFmdERhdjBxTkIvOTl1NDJ2d1ROYlUwSVJ6SldPSmk5L2R6MGl3Q2c9PQo=",
-      "url": "https://github.com/Mythofy-development/Manifests/releases/download/launcher-stable/MythofyClient-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTL04rRWZ4UmN0UFcydGREOVJPN1VnUGl1VnpPcmhTUW50Wk5LN1FRaUpTRHJXQzNleHlyWXZPWi9WZ3FuVTFkNDFtQ0hEb2hGT3g4ZWtlc1dBclM4VXVKeXI2S0FUemdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjIxNzIzCWZpbGU6TXl0aG9meUNsaWVudC1zZXR1cC5leGUKQ1g5K05KVWZxTnIzVFptSHhSV2U2enh4cDFXRXJ5OFlGZ2JaeDZ2QjlnbUFybE9pZDI3ZFVWN1pyaDFkbnFrbWVkQUplb29JVGpJZ2ZVMXl1WTBrQlE9PQo=",
+      "url": "https://github.com/Mythofy-development/Manifests/releases/download/launcher-stable/MythofyClient-setup.exe",
+      "version": "0.4.87"
     },
     "darwin-aarch64": {
       "signature": "",

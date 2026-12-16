@@ -1,7 +1,7 @@
 {
   "version": "0.4.88",
   "notes": "- feat(updater): enforce mandatory client mod updates and minimum version checks (v0.4.88)\n",
-  "pub_date": "2026-12-16T05:39:06Z",
+  "pub_date": "2026-12-16T05:40:05Z",
   "platforms": {
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTL04rRWZ4UmN0UGVnZmFkSVJkb1hCbmNKdHo0cTR4MDAzc1ZVSFAzbDhoVVVtR2E4dXJtMU9RUTY2blhzSUZDR0pMemRIdU9QcDNnWFNaQUxFZzFmM2FsNG1FUG11ZUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzk5NTQ2CWZpbGU6TXl0aG9meUNsaWVudC1zZXR1cC5leGUKQU1WS0tGSCsrTFF3UG95Nk5pMWVjZzRoaG9wWWNYRnJUcVFrMDNIYU1Gd3M2Y25TUWFRS0RvaHBlTUN3V0ZneFFBS0ZmcVpWc2M5QTc3eXI2ck5YRFE9PQo=",
@@ -11,12 +11,12 @@
     "darwin-aarch64": {
       "signature": "",
       "url": "https://github.com/Mythofy-development/Manifests/releases/download/launcher-stable/MythofyClient-macos.dmg",
-      "version": "0.4.87"
+      "version": "0.4.88"
     },
     "darwin-x86_64": {
       "signature": "",
       "url": "https://github.com/Mythofy-development/Manifests/releases/download/launcher-stable/MythofyClient-macos.dmg",
-      "version": "0.4.87"
+      "version": "0.4.88"
     }
   }
 }

@@ -1,12 +1,12 @@
 {
-  "version": "0.4.87",
-  "notes": "- chore(release): bump launcher to v0.4.87\n- fix(auth): use incognito login popup with unique labels so closed MS sign-in never stays white\n- feat(macos): add Codemagic universal macOS build and fix macOS launch/updater support\n",
-  "pub_date": "2026-12-14T04:15:23Z",
+  "version": "0.4.88",
+  "notes": "- feat(updater): enforce mandatory client mod updates and minimum version checks (v0.4.88)\n",
+  "pub_date": "2026-12-16T05:39:06Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTL04rRWZ4UmN0UFcydGREOVJPN1VnUGl1VnpPcmhTUW50Wk5LN1FRaUpTRHJXQzNleHlyWXZPWi9WZ3FuVTFkNDFtQ0hEb2hGT3g4ZWtlc1dBclM4VXVKeXI2S0FUemdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjIxNzIzCWZpbGU6TXl0aG9meUNsaWVudC1zZXR1cC5leGUKQ1g5K05KVWZxTnIzVFptSHhSV2U2enh4cDFXRXJ5OFlGZ2JaeDZ2QjlnbUFybE9pZDI3ZFVWN1pyaDFkbnFrbWVkQUplb29JVGpJZ2ZVMXl1WTBrQlE9PQo=",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTL04rRWZ4UmN0UGVnZmFkSVJkb1hCbmNKdHo0cTR4MDAzc1ZVSFAzbDhoVVVtR2E4dXJtMU9RUTY2blhzSUZDR0pMemRIdU9QcDNnWFNaQUxFZzFmM2FsNG1FUG11ZUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzk5NTQ2CWZpbGU6TXl0aG9meUNsaWVudC1zZXR1cC5leGUKQU1WS0tGSCsrTFF3UG95Nk5pMWVjZzRoaG9wWWNYRnJUcVFrMDNIYU1Gd3M2Y25TUWFRS0RvaHBlTUN3V0ZneFFBS0ZmcVpWc2M5QTc3eXI2ck5YRFE9PQo=",
       "url": "https://github.com/Mythofy-development/Manifests/releases/download/launcher-stable/MythofyClient-setup.exe",
-      "version": "0.4.87"
+      "version": "0.4.88"
     },
     "darwin-aarch64": {
       "signature": "",
